@@ -1,0 +1,53 @@
+* { box-sizing: border-box; margin:0; padding:0; }
+body {
+  font-family: 'Comic Sans MS', 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #ffe0ec, #fff5f8);
+  min-height: 100vh;
+  overflow-x: hidden;
+  text-align: center;
+  color: #7a2e4a;
+  padding: 20px;
+}
+h1 { font-size: 2.5em; margin-top: 40px; color: #d84a72; text-shadow: 2px 2px 0 #fff; }
+.sub { font-size: 1.2em; margin: 10px 0 30px; }
+.cake { font-size: 5em; cursor: pointer; animation: bounce 2s infinite; }
+@keyframes bounce { 0%,100%{transform:translateY(0);} 50%{transform:translateY(-15px);} }
+.card {
+  background: #fff; border-radius: 20px; box-shadow: 0 8px 20px rgba(216,74,114,0.2);
+  max-width: 480px; margin: 30px auto; padding: 25px; display: none;
+}
+.card.show { display: block; animation: pop .5s ease; }
+@keyframes pop { from{transform:scale(0.7);opacity:0;} to{transform:scale(1);opacity:1;} }
+button {
+  background: #ff7aa2; border: none; color: white; padding: 12px 24px;
+  border-radius: 30px; font-size: 1em; cursor: pointer; margin: 8px;
+  box-shadow: 0 4px 10px rgba(255,122,162,0.4);
+}
+button:hover { background: #ff5c8d; }
+.hearts span { position: fixed; top: -10%; font-size: 1.5em; animation: fall linear infinite; pointer-events:none; }
+@keyframes fall { to { transform: translateY(110vh) rotate(360deg); opacity: 0.2; } }
+#wishBox { display:none; margin-top: 20px; }
+
+.qbtns { position: relative; height: 80px; margin-top: 10px; }
+#yesBtn, #noBtn { position: absolute; top: 15px; }
+#yesBtn { left: 50%; transform: translateX(-70px); transition: all .3s ease; }
+#noBtn { left: 50%; transform: translateX(20px); transition: top .15s ease, left .15s ease; }
+#yesBtn.grow { transform: translateX(-70px) scale(1.15); background:#ff5c8d; }
+
+#finalOverlay {
+  display: none; position: fixed; top:0; left:0; width:100%; height:100%;
+  background: linear-gradient(135deg,#ffdce8,#fff0f5);
+  z-index: 999; text-align:center; padding-top: 60px; overflow:hidden;
+}
+#finalOverlay.show { display:block; animation: fadein .6s ease; }
+@keyframes fadein { from{opacity:0;} to{opacity:1;} }
+.bunnyRow { display:flex; justify-content:center; align-items:center; margin-top:40px; }
+.sticker-video {
+  width: 220px;
+  max-width: 80vw;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(216,74,114,0.25);
+}
+.finalText { font-size:1.8em; color:#d84a72; margin-top:20px; text-shadow:1px 1px 0 #fff; }
+.finalSub { font-size:1.1em; margin-top:10px; }
+.bunny .arm { transition: opacity .5s ease; }

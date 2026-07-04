@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday </title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="hearts" id="hearts"></div>
+
+<h1>🎂 Happy Birthday,  🎂</h1>
+<p class="sub">Tap the cake... if you dare 😏</p>
+<div class="cake" onclick="revealCard()">🎂</div>
+
+<div class="card" id="card1">
+  <p>Hey  👀 warning: this website contains unauthorized amounts of cuteness.</p>
+  <button onclick="showNext(2)">Proceed at your own risk 🤭</button>
+</div>
+
+<div class="card" id="card2">
+  <p>Okay fine, it's me 🙈 I built you an entire website instead of just texting "hbd". You're welcome.</p>
+  <button onclick="showNext(3)">Impressive, continue ➡️</button>
+</div>
+
+<div class="card" id="card3">
+  <p>You're funny, a little chaotic, and somehow you make boring days less boring. Rare talent honestly 🌟</p>
+  <button onclick="showNext(4)">Flattery accepted, go on...</button>
+</div>
+
+<div class="card" id="card4">
+  <p>Scientists are still studying how one person can be this annoying and this likeable at the same time 💫 (affectionate)</p>
+  <button onclick="showNext(5)">Okay okay, get to the point 😄</button>
+</div>
+
+<div class="card" id="card5">
+  <p><b>Happy Birthday </b><br>Here's to another year of you causing minor chaos and being weirdly great at it. 🎉<br><br>— from someone typing this with a suspicious amount of enthusiasm 😊</p>
+  <button onclick="popConfetti(); showNext(6)">🎈 Celebrate!</button>
+</div>
+
+<div class="card" id="card6">
+  <p>Okay real talk for one second ... 👀</p>
+  <p style="margin-top:10px; font-size:1.2em;"><b>Do you want to stay with me?</b></p>
+  <p style="margin-top:6px; font-size:0.85em; color:#a15b74;">(the No button is a little shy, heads up)</p>
+  <div class="qbtns">
+    <button id="yesBtn" onclick="sayYes()">Yes 💖</button>
+    <button id="noBtn" onmouseover="dodge()">No</button>
+  </div>
+</div>
+
+<div id="finalOverlay">
+  <div class="finalText">He said yes 🐰💕 (the No button never stood a chance)</div>
+<div class="bunnyRow">
+  <video class="sticker-video" id="birthdayVideo" src="video1.mp4" autoplay loop muted playsinline></video>
+</div>
+  <div class="finalText" style="font-size:1.3em; margin-top:30px;">🎉 Happy Birthday, 🎉</div>
+  <div class="finalSub">Congrats, you're stuck with me now. No refunds, no exchanges. 💗</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
